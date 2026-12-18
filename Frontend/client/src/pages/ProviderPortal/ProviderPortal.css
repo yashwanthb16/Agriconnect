@@ -1,0 +1,161 @@
+.provider-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.provider-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.provider-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-xs);
+}
+
+.provider-card__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-primary-dark);
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.provider-card__head h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.upload-btn {
+  width: 100%;
+  height: 43px;
+}
+
+.provider-img-preview {
+  height: 150px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-primary-light);
+}
+
+.provider-img-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.provider-requests,
+.provider-listings {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.provider-request-item,
+.provider-listing-row {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  background-color: var(--color-cream);
+}
+
+.provider-request-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.provider-request-top p,
+.provider-listing-row p {
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.provider-request-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.provider-request-actions button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.provider-listing-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.provider-listing-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inline-price-edit {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.inline-price-edit input {
+  width: 90px;
+  padding: 6px 10px;
+}
+
+/* Status Pills */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-pill--pending {
+  background-color: #fff8e1;
+  color: #e65100;
+  border: 1px solid #ffe082;
+}
+
+.status-pill--accepted {
+  background-color: #e8f5e9;
+  color: #1b5e20;
+  border: 1px solid #a5d6a7;
+}
+
+.status-pill--rejected {
+  background-color: #ffebee;
+  color: #c62828;
+  border: 1px solid #ef9a9a;
+}
+
+.status-pill--completed {
+  background-color: #e3f2fd;
+  color: #1565c0;
+  border: 1px solid #90caf9;
+}
+
+@media (max-width: 960px) {
+  .provider-grid {
+    grid-template-columns: 1fr;
+  }
+}

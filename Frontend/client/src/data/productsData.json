@@ -1,0 +1,3094 @@
+[
+  {
+    "id": "prod-1",
+    "name": "Basmati 1121 Paddy Seeds",
+    "category": "Seeds",
+    "subCategory": "Paddy Seeds",
+    "price": 140,
+    "unit": "kg",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-1.webp",
+    "popularityScore": 87,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Basmati 1121 Paddy Seeds under Paddy Seeds (Seeds), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-2",
+    "name": "Sona Masoori High-Yield Paddy Seeds",
+    "category": "Seeds",
+    "subCategory": "Paddy Seeds",
+    "price": 95,
+    "unit": "kg",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 39,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-2.webp",
+    "popularityScore": 74,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Sona Masoori High-Yield Paddy Seeds under Paddy Seeds (Seeds), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-3",
+    "name": "HD-2967 Certified Wheat Seeds",
+    "category": "Seeds",
+    "subCategory": "Wheat Seeds",
+    "price": 52,
+    "unit": "kg",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-3.webp",
+    "popularityScore": 61,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "HD-2967 Certified Wheat Seeds under Wheat Seeds (Seeds), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-4",
+    "name": "Sharbati Rust-Resistant Wheat Seeds",
+    "category": "Seeds",
+    "subCategory": "Wheat Seeds",
+    "price": 64,
+    "unit": "kg",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 53,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-4.webp",
+    "popularityScore": 48,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Sharbati Rust-Resistant Wheat Seeds under Wheat Seeds (Seeds), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-5",
+    "name": "Sweet Corn Golden Maize Seeds",
+    "category": "Seeds",
+    "subCategory": "Maize Seeds",
+    "price": 260,
+    "unit": "kg",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-5.webp",
+    "popularityScore": 35,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Sweet Corn Golden Maize Seeds under Maize Seeds (Seeds), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-6",
+    "name": "Kharif Dent Maize Seeds",
+    "category": "Seeds",
+    "subCategory": "Maize Seeds",
+    "price": 185,
+    "unit": "kg",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 67,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-6.webp",
+    "popularityScore": 97,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Kharif Dent Maize Seeds under Maize Seeds (Seeds), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-7",
+    "name": "Arka Rakshak Disease-Tolerant Tomato Seeds",
+    "category": "Seeds",
+    "subCategory": "Tomato Seeds",
+    "price": 620,
+    "unit": "bag",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-7.webp",
+    "popularityScore": 84,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Arka Rakshak Disease-Tolerant Tomato Seeds under Tomato Seeds (Seeds), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-8",
+    "name": "Roma Determinate Tomato Seed Pack",
+    "category": "Seeds",
+    "subCategory": "Tomato Seeds",
+    "price": 480,
+    "unit": "bag",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 81,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-8.webp",
+    "popularityScore": 71,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Roma Determinate Tomato Seed Pack under Tomato Seeds (Seeds), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-9",
+    "name": "N-53 Red Onion Certified Seeds",
+    "category": "Seeds",
+    "subCategory": "Onion Seeds",
+    "price": 890,
+    "unit": "kg",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-9.webp",
+    "popularityScore": 58,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "N-53 Red Onion Certified Seeds under Onion Seeds (Seeds), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-10",
+    "name": "Bhima Super Kharif Onion Seeds",
+    "category": "Seeds",
+    "subCategory": "Onion Seeds",
+    "price": 950,
+    "unit": "kg",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 95,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-10.webp",
+    "popularityScore": 45,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Bhima Super Kharif Onion Seeds under Onion Seeds (Seeds), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-11",
+    "name": "Guntur Teja Hot Chilli Seeds",
+    "category": "Seeds",
+    "subCategory": "Chilli Seeds",
+    "price": 780,
+    "unit": "bag",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/seeds/prod-11.webp",
+    "popularityScore": 32,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Guntur Teja Hot Chilli Seeds under Chilli Seeds (Seeds), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-12",
+    "name": "Byadgi Aromatic Chilli Seed Pack",
+    "category": "Seeds",
+    "subCategory": "Chilli Seeds",
+    "price": 720,
+    "unit": "bag",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 109,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-12.webp",
+    "popularityScore": 94,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Byadgi Aromatic Chilli Seed Pack under Chilli Seeds (Seeds), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-13",
+    "name": "Long-Staple Desi Cotton Seeds",
+    "category": "Seeds",
+    "subCategory": "Cotton Seeds",
+    "price": 650,
+    "unit": "bag",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 116,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-13.webp",
+    "popularityScore": 81,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Long-Staple Desi Cotton Seeds under Cotton Seeds (Seeds), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-14",
+    "name": "Drought-Tolerant Bollgard Cotton Seeds",
+    "category": "Seeds",
+    "subCategory": "Cotton Seeds",
+    "price": 810,
+    "unit": "bag",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 123,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-14.webp",
+    "popularityScore": 68,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Drought-Tolerant Bollgard Cotton Seeds under Cotton Seeds (Seeds), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-15",
+    "name": "Bold-Kernel GG-20 Groundnut Seeds",
+    "category": "Seeds",
+    "subCategory": "Groundnut Seeds",
+    "price": 135,
+    "unit": "kg",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 130,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-15.webp",
+    "popularityScore": 55,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Bold-Kernel GG-20 Groundnut Seeds under Groundnut Seeds (Seeds), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-16",
+    "name": "TAG-24 Early Maturing Groundnut Seeds",
+    "category": "Seeds",
+    "subCategory": "Groundnut Seeds",
+    "price": 128,
+    "unit": "kg",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 137,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-16.webp",
+    "popularityScore": 42,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "TAG-24 Early Maturing Groundnut Seeds under Groundnut Seeds (Seeds), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-17",
+    "name": "Kitchen Garden Okra & Brinjal Seed Combo",
+    "category": "Seeds",
+    "subCategory": "Vegetable Seeds",
+    "price": 320,
+    "unit": "bag",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 144,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-17.webp",
+    "popularityScore": 29,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Kitchen Garden Okra & Brinjal Seed Combo under Vegetable Seeds (Seeds), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-18",
+    "name": "Winter Leafy Spinach & Coriander Seeds",
+    "category": "Seeds",
+    "subCategory": "Vegetable Seeds",
+    "price": 240,
+    "unit": "bag",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 151,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-18.webp",
+    "popularityScore": 91,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Winter Leafy Spinach & Coriander Seeds under Vegetable Seeds (Seeds), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-19",
+    "name": "F1 Hybrid Bottle Gourd Seeds",
+    "category": "Seeds",
+    "subCategory": "Hybrid Seeds",
+    "price": 540,
+    "unit": "bag",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 158,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-19.webp",
+    "popularityScore": 78,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "F1 Hybrid Bottle Gourd Seeds under Hybrid Seeds (Seeds), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-20",
+    "name": "F1 High-Brix Watermelon Hybrid Seeds",
+    "category": "Seeds",
+    "subCategory": "Hybrid Seeds",
+    "price": 890,
+    "unit": "bag",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 25,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/seeds/prod-20.webp",
+    "popularityScore": 65,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "F1 High-Brix Watermelon Hybrid Seeds under Hybrid Seeds (Seeds), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-21",
+    "name": "Enriched Neem-Cake Organic Manure",
+    "category": "Fertilizers",
+    "subCategory": "Organic Fertilizer",
+    "price": 460,
+    "unit": "bag",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-21.webp",
+    "popularityScore": 52,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Enriched Neem-Cake Organic Manure under Organic Fertilizer (Fertilizers), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-22",
+    "name": "Composted Farmyard Organic Granules",
+    "category": "Fertilizers",
+    "subCategory": "Organic Fertilizer",
+    "price": 390,
+    "unit": "bag",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/fertilizers/prod-22.webp",
+    "popularityScore": 39,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Composted Farmyard Organic Granules under Organic Fertilizer (Fertilizers), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-23",
+    "name": "Neem-Coated Prilled Urea (45 kg)",
+    "category": "Fertilizers",
+    "subCategory": "Urea",
+    "price": 280,
+    "unit": "bag",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-23.webp",
+    "popularityScore": 26,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Neem-Coated Prilled Urea (45 kg) under Urea (Fertilizers), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-24",
+    "name": "Granular Nitrogen Urea Soil Feed",
+    "category": "Fertilizers",
+    "subCategory": "Urea",
+    "price": 310,
+    "unit": "bag",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 53,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-24.webp",
+    "popularityScore": 88,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Granular Nitrogen Urea Soil Feed under Urea (Fertilizers), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-25",
+    "name": "Diammonium Phosphate DAP 18-46-0 (50 kg)",
+    "category": "Fertilizers",
+    "subCategory": "DAP",
+    "price": 1350,
+    "unit": "bag",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-25.webp",
+    "popularityScore": 75,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Diammonium Phosphate DAP 18-46-0 (50 kg) under DAP (Fertilizers), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-26",
+    "name": "Water-Soluble Starter DAP Pack",
+    "category": "Fertilizers",
+    "subCategory": "DAP",
+    "price": 980,
+    "unit": "bag",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 67,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-26.webp",
+    "popularityScore": 62,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Water-Soluble Starter DAP Pack under DAP (Fertilizers), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-27",
+    "name": "Balanced NPK 19-19-19 Foliar Grade",
+    "category": "Fertilizers",
+    "subCategory": "NPK Fertilizer",
+    "price": 1120,
+    "unit": "bag",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-27.webp",
+    "popularityScore": 49,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Balanced NPK 19-19-19 Foliar Grade under NPK Fertilizer (Fertilizers), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-28",
+    "name": "Complex NPK 10-26-26 Flowering Boost",
+    "category": "Fertilizers",
+    "subCategory": "NPK Fertilizer",
+    "price": 1420,
+    "unit": "bag",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 81,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-28.webp",
+    "popularityScore": 36,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Complex NPK 10-26-26 Flowering Boost under NPK Fertilizer (Fertilizers), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-29",
+    "name": "Pure Earthworm Castings Vermicompost",
+    "category": "Fertilizers",
+    "subCategory": "Vermicompost",
+    "price": 320,
+    "unit": "bag",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-29.webp",
+    "popularityScore": 98,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Pure Earthworm Castings Vermicompost under Vermicompost (Fertilizers), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-30",
+    "name": "Sifted Organic Vermicompost Nursery Mix",
+    "category": "Fertilizers",
+    "subCategory": "Vermicompost",
+    "price": 260,
+    "unit": "bag",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 95,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-30.webp",
+    "popularityScore": 85,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Sifted Organic Vermicompost Nursery Mix under Vermicompost (Fertilizers), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-31",
+    "name": "Muriate of Potash MOP 0-0-60 (50 kg)",
+    "category": "Fertilizers",
+    "subCategory": "Potash",
+    "price": 1680,
+    "unit": "bag",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 102,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-31.webp",
+    "popularityScore": 72,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Muriate of Potash MOP 0-0-60 (50 kg) under Potash (Fertilizers), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-32",
+    "name": "Sulphate of Potash Fruit Finish",
+    "category": "Fertilizers",
+    "subCategory": "Potash",
+    "price": 1240,
+    "unit": "bag",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 109,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-32.webp",
+    "popularityScore": 59,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Sulphate of Potash Fruit Finish under Potash (Fertilizers), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-33",
+    "name": "Rhizobium & Azotobacter Liquid Biofertilizer",
+    "category": "Fertilizers",
+    "subCategory": "Biofertilizers",
+    "price": 290,
+    "unit": "litre",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/fertilizers/prod-33.webp",
+    "popularityScore": 46,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 litre",
+    "description": "Rhizobium & Azotobacter Liquid Biofertilizer under Biofertilizers (Fertilizers), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-34",
+    "name": "Phosphate Solubilizing Bacteria (PSB) Culture",
+    "category": "Fertilizers",
+    "subCategory": "Biofertilizers",
+    "price": 245,
+    "unit": "litre",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 123,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-34.webp",
+    "popularityScore": 33,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Phosphate Solubilizing Bacteria (PSB) Culture under Biofertilizers (Fertilizers), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-35",
+    "name": "Chelated Zinc & Boron Micronutrient Mix",
+    "category": "Fertilizers",
+    "subCategory": "Micronutrients",
+    "price": 410,
+    "unit": "kg",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 130,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-35.webp",
+    "popularityScore": 95,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Chelated Zinc & Boron Micronutrient Mix under Micronutrients (Fertilizers), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-36",
+    "name": "Multi-Micronutrient Crop Vitality Blend",
+    "category": "Fertilizers",
+    "subCategory": "Micronutrients",
+    "price": 520,
+    "unit": "bag",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 137,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/fertilizers/prod-36.webp",
+    "popularityScore": 82,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Multi-Micronutrient Crop Vitality Blend under Micronutrients (Fertilizers), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-37",
+    "name": "Botanical Garlic-Chilli Crop Shield",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Organic Pesticides",
+    "price": 380,
+    "unit": "litre",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 144,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-37.webp",
+    "popularityScore": 69,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Botanical Garlic-Chilli Crop Shield under Organic Pesticides (Pesticides and Crop Protection), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-38",
+    "name": "Karanjin Cold-Pressed Organic Spray",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Organic Pesticides",
+    "price": 440,
+    "unit": "litre",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 151,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-38.webp",
+    "popularityScore": 56,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Karanjin Cold-Pressed Organic Spray under Organic Pesticides (Pesticides and Crop Protection), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-39",
+    "name": "Herbal Leaf-Curl Plant Protector",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Organic Pesticides",
+    "price": 360,
+    "unit": "litre",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 158,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-39.webp",
+    "popularityScore": 43,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 litre",
+    "description": "Herbal Leaf-Curl Plant Protector under Organic Pesticides (Pesticides and Crop Protection), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-40",
+    "name": "Systemic Aphid & Whitefly Control",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Insecticides",
+    "price": 560,
+    "unit": "litre",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 25,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-40.webp",
+    "popularityScore": 30,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Systemic Aphid & Whitefly Control under Insecticides (Pesticides and Crop Protection), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-41",
+    "name": "Bollworm & Stem Borer Crop Guard",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Insecticides",
+    "price": 690,
+    "unit": "litre",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-41.webp",
+    "popularityScore": 92,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Bollworm & Stem Borer Crop Guard under Insecticides (Pesticides and Crop Protection), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-42",
+    "name": "Broad-Spectrum Sucking Pest Emulsion",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Insecticides",
+    "price": 510,
+    "unit": "litre",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 39,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-42.webp",
+    "popularityScore": 79,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 litre",
+    "description": "Broad-Spectrum Sucking Pest Emulsion under Insecticides (Pesticides and Crop Protection), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-43",
+    "name": "Copper Oxychloride Blight Fungicide",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Fungicides",
+    "price": 430,
+    "unit": "kg",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-43.webp",
+    "popularityScore": 66,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Copper Oxychloride Blight Fungicide under Fungicides (Pesticides and Crop Protection), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-44",
+    "name": "Systemic Powdery Mildew Control",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Fungicides",
+    "price": 620,
+    "unit": "litre",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/pesticides/prod-44.webp",
+    "popularityScore": 53,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Systemic Powdery Mildew Control under Fungicides (Pesticides and Crop Protection), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-45",
+    "name": "Seed-Treatment Trichoderma Fungicide",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Fungicides",
+    "price": 340,
+    "unit": "kg",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-45.webp",
+    "popularityScore": 40,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Seed-Treatment Trichoderma Fungicide under Fungicides (Pesticides and Crop Protection), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-46",
+    "name": "Pre-Emergence Paddy Weed Control",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Herbicides",
+    "price": 495,
+    "unit": "litre",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 67,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-46.webp",
+    "popularityScore": 27,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Pre-Emergence Paddy Weed Control under Herbicides (Pesticides and Crop Protection), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-47",
+    "name": "Selective Broadleaf Field Herbicide",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Herbicides",
+    "price": 540,
+    "unit": "litre",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-47.webp",
+    "popularityScore": 89,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Selective Broadleaf Field Herbicide under Herbicides (Pesticides and Crop Protection), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-48",
+    "name": "1500 PPM Cold-Pressed Pure Neem Oil",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Neem Oil",
+    "price": 420,
+    "unit": "litre",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 81,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-48.webp",
+    "popularityScore": 76,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 litre",
+    "description": "1500 PPM Cold-Pressed Pure Neem Oil under Neem Oil (Pesticides and Crop Protection), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-49",
+    "name": "Emulsified 3000 PPM Azadirachtin Neem Oil",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Neem Oil",
+    "price": 580,
+    "unit": "litre",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-49.webp",
+    "popularityScore": 63,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Emulsified 3000 PPM Azadirachtin Neem Oil under Neem Oil (Pesticides and Crop Protection), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-50",
+    "name": "Organic Orchard Neem Spray Concentrate",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Neem Oil",
+    "price": 390,
+    "unit": "litre",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 95,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-50.webp",
+    "popularityScore": 50,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Organic Orchard Neem Spray Concentrate under Neem Oil (Pesticides and Crop Protection), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-51",
+    "name": "Beauveria Bassiana Bio-Insecticide",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Bio-Pesticides",
+    "price": 360,
+    "unit": "litre",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 102,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-51.webp",
+    "popularityScore": 37,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 litre",
+    "description": "Beauveria Bassiana Bio-Insecticide under Bio-Pesticides (Pesticides and Crop Protection), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-52",
+    "name": "Bacillus Thuringiensis Larvae Bio-Control",
+    "category": "Pesticides and Crop Protection",
+    "subCategory": "Bio-Pesticides",
+    "price": 450,
+    "unit": "litre",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 109,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/pesticides/prod-52.webp",
+    "popularityScore": 99,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Bacillus Thuringiensis Larvae Bio-Control under Bio-Pesticides (Pesticides and Crop Protection), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-53",
+    "name": "16L Battery-Operated Knapsack Sprayer",
+    "category": "Farming Equipment",
+    "subCategory": "Sprayers",
+    "price": 2850,
+    "unit": "piece",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 116,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-53.webp",
+    "popularityScore": 86,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "16L Battery-Operated Knapsack Sprayer under Sprayers (Farming Equipment), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-54",
+    "name": "Manual Brass-Nozzle Backpack Sprayer",
+    "category": "Farming Equipment",
+    "subCategory": "Sprayers",
+    "price": 1450,
+    "unit": "piece",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 123,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-54.webp",
+    "popularityScore": 73,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "Manual Brass-Nozzle Backpack Sprayer under Sprayers (Farming Equipment), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-55",
+    "name": "2 HP Agricultural Centrifugal Water Pump",
+    "category": "Farming Equipment",
+    "subCategory": "Water Pumps",
+    "price": 8900,
+    "unit": "piece",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/equipment/prod-55.webp",
+    "popularityScore": 60,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "2 HP Agricultural Centrifugal Water Pump under Water Pumps (Farming Equipment), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-56",
+    "name": "5 HP Diesel Portable Field Pump",
+    "category": "Farming Equipment",
+    "subCategory": "Water Pumps",
+    "price": 18500,
+    "unit": "piece",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 137,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-56.webp",
+    "popularityScore": 47,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "5 HP Diesel Portable Field Pump under Water Pumps (Farming Equipment), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-57",
+    "name": "1-Acre Inline Drip Irrigation Starter Kit",
+    "category": "Farming Equipment",
+    "subCategory": "Drip Irrigation Kits",
+    "price": 12400,
+    "unit": "piece",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 144,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-57.webp",
+    "popularityScore": 34,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "1-Acre Inline Drip Irrigation Starter Kit under Drip Irrigation Kits (Farming Equipment), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-58",
+    "name": "Kitchen & Orchard Micro-Drip Kit (50 Plants)",
+    "category": "Farming Equipment",
+    "subCategory": "Drip Irrigation Kits",
+    "price": 1850,
+    "unit": "piece",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 151,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-58.webp",
+    "popularityScore": 96,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Kitchen & Orchard Micro-Drip Kit (50 Plants) under Drip Irrigation Kits (Farming Equipment), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-59",
+    "name": "Brass Impact Rotating Field Sprinkler",
+    "category": "Farming Equipment",
+    "subCategory": "Sprinklers",
+    "price": 640,
+    "unit": "piece",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 158,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-59.webp",
+    "popularityScore": 83,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Brass Impact Rotating Field Sprinkler under Sprinklers (Farming Equipment), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-60",
+    "name": "HDPE Portable Rain-Gun Sprinkler Set",
+    "category": "Farming Equipment",
+    "subCategory": "Sprinklers",
+    "price": 4200,
+    "unit": "piece",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 25,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-60.webp",
+    "popularityScore": 70,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "HDPE Portable Rain-Gun Sprinkler Set under Sprinklers (Farming Equipment), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-61",
+    "name": "9-Tyne Spring-Loaded Tractor Cultivator",
+    "category": "Farming Equipment",
+    "subCategory": "Cultivators",
+    "price": 24500,
+    "unit": "piece",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-61.webp",
+    "popularityScore": 57,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "9-Tyne Spring-Loaded Tractor Cultivator under Cultivators (Farming Equipment), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-62",
+    "name": "Manual Wheel Hoe Inter-Row Cultivator",
+    "category": "Farming Equipment",
+    "subCategory": "Cultivators",
+    "price": 1950,
+    "unit": "piece",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 39,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-62.webp",
+    "popularityScore": 44,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Manual Wheel Hoe Inter-Row Cultivator under Cultivators (Farming Equipment), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-63",
+    "name": "2-Bottom Reversible Mould Board Plough",
+    "category": "Farming Equipment",
+    "subCategory": "Ploughs",
+    "price": 34000,
+    "unit": "piece",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-63.webp",
+    "popularityScore": 31,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "2-Bottom Reversible Mould Board Plough under Ploughs (Farming Equipment), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-64",
+    "name": "Heavy-Duty Single Furrow Ridger Plough",
+    "category": "Farming Equipment",
+    "subCategory": "Ploughs",
+    "price": 6800,
+    "unit": "piece",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 53,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-64.webp",
+    "popularityScore": 93,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Heavy-Duty Single Furrow Ridger Plough under Ploughs (Farming Equipment), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-65",
+    "name": "Serrated Carbon-Steel Paddy Sickle (Set of 4)",
+    "category": "Farming Equipment",
+    "subCategory": "Harvesting Tools",
+    "price": 580,
+    "unit": "piece",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-65.webp",
+    "popularityScore": 80,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Serrated Carbon-Steel Paddy Sickle (Set of 4) under Harvesting Tools (Farming Equipment), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-66",
+    "name": "Telescopic Orchard Fruit Picker Pole",
+    "category": "Farming Equipment",
+    "subCategory": "Harvesting Tools",
+    "price": 1350,
+    "unit": "piece",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/equipment/prod-66.webp",
+    "popularityScore": 67,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "Telescopic Orchard Fruit Picker Pole under Harvesting Tools (Farming Equipment), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-67",
+    "name": "Stainless Steel Secateurs & Pruning Shear",
+    "category": "Farming Equipment",
+    "subCategory": "Harvesting Tools",
+    "price": 620,
+    "unit": "piece",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-67.webp",
+    "popularityScore": 54,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Stainless Steel Secateurs & Pruning Shear under Harvesting Tools (Farming Equipment), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-68",
+    "name": "7 HP Petrol Mini Power Tiller & Weeder",
+    "category": "Farming Equipment",
+    "subCategory": "Power Tillers",
+    "price": 32500,
+    "unit": "piece",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 81,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-68.webp",
+    "popularityScore": 41,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "7 HP Petrol Mini Power Tiller & Weeder under Power Tillers (Farming Equipment), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-69",
+    "name": "9 HP Diesel Multi-Attachment Power Tiller",
+    "category": "Farming Equipment",
+    "subCategory": "Power Tillers",
+    "price": 54000,
+    "unit": "piece",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-69.webp",
+    "popularityScore": 28,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "9 HP Diesel Multi-Attachment Power Tiller under Power Tillers (Farming Equipment), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-70",
+    "name": "Compact 3-HP Inter-Cultivation Rotary Tiller",
+    "category": "Farming Equipment",
+    "subCategory": "Power Tillers",
+    "price": 22900,
+    "unit": "piece",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 95,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/equipment/prod-70.webp",
+    "popularityScore": 90,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Compact 3-HP Inter-Cultivation Rotary Tiller under Power Tillers (Farming Equipment), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-71",
+    "name": "Aged Basmati Rice (Direct Farm Lot)",
+    "category": "Agricultural Products",
+    "subCategory": "Rice",
+    "price": 96,
+    "unit": "kg",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 102,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-71.webp",
+    "popularityScore": 77,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Aged Basmati Rice (Direct Farm Lot) under Rice (Agricultural Products), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-72",
+    "name": "Unpolished Sona Masoori Raw Rice",
+    "category": "Agricultural Products",
+    "subCategory": "Rice",
+    "price": 58,
+    "unit": "kg",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 109,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-72.webp",
+    "popularityScore": 64,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Unpolished Sona Masoori Raw Rice under Rice (Agricultural Products), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-73",
+    "name": "Sharbati Whole Wheat Grain",
+    "category": "Agricultural Products",
+    "subCategory": "Wheat",
+    "price": 38,
+    "unit": "kg",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 116,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-73.webp",
+    "popularityScore": 51,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Sharbati Whole Wheat Grain under Wheat (Agricultural Products), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-74",
+    "name": "Durum Khapli Emmer Wheat",
+    "category": "Agricultural Products",
+    "subCategory": "Wheat",
+    "price": 62,
+    "unit": "kg",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 123,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-74.webp",
+    "popularityScore": 38,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Durum Khapli Emmer Wheat under Wheat (Agricultural Products), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-75",
+    "name": "Sun-Dried Yellow Feed & Flour Maize",
+    "category": "Agricultural Products",
+    "subCategory": "Maize",
+    "price": 28,
+    "unit": "kg",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 130,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-75.webp",
+    "popularityScore": 100,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Sun-Dried Yellow Feed & Flour Maize under Maize (Agricultural Products), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-76",
+    "name": "Fresh Sweet Corn Cob Harvest Crate",
+    "category": "Agricultural Products",
+    "subCategory": "Maize",
+    "price": 44,
+    "unit": "kg",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 137,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-76.webp",
+    "popularityScore": 87,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Fresh Sweet Corn Cob Harvest Crate under Maize (Agricultural Products), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-77",
+    "name": "Raw Bold-Pod Gujarat Groundnuts",
+    "category": "Agricultural Products",
+    "subCategory": "Groundnuts",
+    "price": 115,
+    "unit": "kg",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/crops/prod-77.webp",
+    "popularityScore": 74,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Raw Bold-Pod Gujarat Groundnuts under Groundnuts (Agricultural Products), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-78",
+    "name": "Shelled Organic Red-Skin Peanuts",
+    "category": "Agricultural Products",
+    "subCategory": "Groundnuts",
+    "price": 132,
+    "unit": "kg",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 151,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-78.webp",
+    "popularityScore": 61,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Shelled Organic Red-Skin Peanuts under Groundnuts (Agricultural Products), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-79",
+    "name": "Mature Dehusked Pollachi Coconuts",
+    "category": "Agricultural Products",
+    "subCategory": "Coconut",
+    "price": 36,
+    "unit": "piece",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 158,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-79.webp",
+    "popularityScore": 48,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Mature Dehusked Pollachi Coconuts under Coconut (Agricultural Products), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-80",
+    "name": "Sun-Dried Milling Copra Halves",
+    "category": "Agricultural Products",
+    "subCategory": "Coconut",
+    "price": 148,
+    "unit": "kg",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 25,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-80.webp",
+    "popularityScore": 35,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Sun-Dried Milling Copra Halves under Coconut (Agricultural Products), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-81",
+    "name": "Salem High-Curcumin Turmeric Fingers",
+    "category": "Agricultural Products",
+    "subCategory": "Turmeric",
+    "price": 165,
+    "unit": "kg",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-81.webp",
+    "popularityScore": 97,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Salem High-Curcumin Turmeric Fingers under Turmeric (Agricultural Products), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-82",
+    "name": "Waigaon Organic Raw Turmeric Rhizomes",
+    "category": "Agricultural Products",
+    "subCategory": "Turmeric",
+    "price": 145,
+    "unit": "kg",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 39,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-82.webp",
+    "popularityScore": 84,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Waigaon Organic Raw Turmeric Rhizomes under Turmeric (Agricultural Products), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-83",
+    "name": "Fresh Juicing Cane Bundles (Co-86032)",
+    "category": "Agricultural Products",
+    "subCategory": "Sugarcane",
+    "price": 12,
+    "unit": "kg",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-83.webp",
+    "popularityScore": 71,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Fresh Juicing Cane Bundles (Co-86032) under Sugarcane (Agricultural Products), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-84",
+    "name": "Farm-Made Chemical-Free Jaggery Blocks",
+    "category": "Agricultural Products",
+    "subCategory": "Sugarcane",
+    "price": 74,
+    "unit": "kg",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 53,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-84.webp",
+    "popularityScore": 58,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Farm-Made Chemical-Free Jaggery Blocks under Sugarcane (Agricultural Products), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-85",
+    "name": "Organic Vine Tomatoes",
+    "category": "Agricultural Products",
+    "subCategory": "Vegetables",
+    "price": 42,
+    "unit": "kg",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-85.webp",
+    "popularityScore": 45,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Organic Vine Tomatoes under Vegetables (Agricultural Products), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-86",
+    "name": "Farm Fresh Red Onions",
+    "category": "Agricultural Products",
+    "subCategory": "Vegetables",
+    "price": 34,
+    "unit": "kg",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 67,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-86.webp",
+    "popularityScore": 32,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Farm Fresh Red Onions under Vegetables (Agricultural Products), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-87",
+    "name": "Fresh Peppers & Root Harvest",
+    "category": "Agricultural Products",
+    "subCategory": "Vegetables",
+    "price": 68,
+    "unit": "kg",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-87.webp",
+    "popularityScore": 94,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Fresh Peppers & Root Harvest under Vegetables (Agricultural Products), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-88",
+    "name": "Hill-Grown Fresh Carrots & Potatoes",
+    "category": "Agricultural Products",
+    "subCategory": "Vegetables",
+    "price": 39,
+    "unit": "kg",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/crops/prod-88.webp",
+    "popularityScore": 81,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Hill-Grown Fresh Carrots & Potatoes under Vegetables (Agricultural Products), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-89",
+    "name": "Himalayan Crisp Apples",
+    "category": "Agricultural Products",
+    "subCategory": "Fruits",
+    "price": 125,
+    "unit": "kg",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-89.webp",
+    "popularityScore": 68,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Himalayan Crisp Apples under Fruits (Agricultural Products), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-90",
+    "name": "Kinnaur Orchard Royal Apples",
+    "category": "Agricultural Products",
+    "subCategory": "Fruits",
+    "price": 145,
+    "unit": "kg",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 95,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-90.webp",
+    "popularityScore": 55,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Kinnaur Orchard Royal Apples under Fruits (Agricultural Products), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-91",
+    "name": "Unpolished Toor Dal (Pigeon Pea)",
+    "category": "Agricultural Products",
+    "subCategory": "Pulses",
+    "price": 138,
+    "unit": "kg",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 102,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-91.webp",
+    "popularityScore": 42,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Unpolished Toor Dal (Pigeon Pea) under Pulses (Agricultural Products), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-92",
+    "name": "Organic Green Moong Whole",
+    "category": "Agricultural Products",
+    "subCategory": "Pulses",
+    "price": 118,
+    "unit": "kg",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 109,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-92.webp",
+    "popularityScore": 29,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "5 kg",
+    "description": "Organic Green Moong Whole under Pulses (Agricultural Products), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-93",
+    "name": "Desi Chana Bengal Gram",
+    "category": "Agricultural Products",
+    "subCategory": "Pulses",
+    "price": 84,
+    "unit": "kg",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 116,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/crops/prod-93.webp",
+    "popularityScore": 91,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "5 kg",
+    "description": "Desi Chana Bengal Gram under Pulses (Agricultural Products), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-94",
+    "name": "High-Protein Dairy Cattle Pelleted Feed (50 kg)",
+    "category": "Animal Husbandry",
+    "subCategory": "Cattle Feed",
+    "price": 1320,
+    "unit": "bag",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 123,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-94.webp",
+    "popularityScore": 78,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "High-Protein Dairy Cattle Pelleted Feed (50 kg) under Cattle Feed (Animal Husbandry), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-95",
+    "name": "Balanced Calf Growth Mash Feed",
+    "category": "Animal Husbandry",
+    "subCategory": "Cattle Feed",
+    "price": 1180,
+    "unit": "bag",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 130,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-95.webp",
+    "popularityScore": 65,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Balanced Calf Growth Mash Feed under Cattle Feed (Animal Husbandry), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-96",
+    "name": "Bypass Fat Lactation Booster Cattle Feed",
+    "category": "Animal Husbandry",
+    "subCategory": "Cattle Feed",
+    "price": 1540,
+    "unit": "bag",
+    "seller": "Deepak Verma",
+    "farmName": "Ganga Agri Inputs",
+    "location": "Varanasi, Uttar Pradesh",
+    "stock": 137,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-96.webp",
+    "popularityScore": 52,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Bypass Fat Lactation Booster Cattle Feed under Cattle Feed (Animal Husbandry), supplied directly by Ganga Agri Inputs in Varanasi, Uttar Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-97",
+    "name": "Layer Mash Calcium-Enriched Poultry Feed",
+    "category": "Animal Husbandry",
+    "subCategory": "Poultry Feed",
+    "price": 1480,
+    "unit": "bag",
+    "seller": "Lakshmi Narayanan",
+    "farmName": "Coimbatore Farm Tools",
+    "location": "Coimbatore, Tamil Nadu",
+    "stock": 144,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-97.webp",
+    "popularityScore": 39,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Layer Mash Calcium-Enriched Poultry Feed under Poultry Feed (Animal Husbandry), supplied directly by Coimbatore Farm Tools in Coimbatore, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-98",
+    "name": "Broiler Starter Crumbles (50 kg)",
+    "category": "Animal Husbandry",
+    "subCategory": "Poultry Feed",
+    "price": 1720,
+    "unit": "bag",
+    "seller": "Rajendra Kulkarni",
+    "farmName": "Krishi Mitra Supplies",
+    "location": "Pune, Maharashtra",
+    "stock": 151,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-98.webp",
+    "popularityScore": 26,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 bag",
+    "description": "Broiler Starter Crumbles (50 kg) under Poultry Feed (Animal Husbandry), supplied directly by Krishi Mitra Supplies in Pune, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-99",
+    "name": "Free-Range Desi Bird Grain Mix",
+    "category": "Animal Husbandry",
+    "subCategory": "Poultry Feed",
+    "price": 1290,
+    "unit": "bag",
+    "seller": "Ramesh Patel",
+    "farmName": "GreenValley Farm",
+    "location": "Nashik, Maharashtra",
+    "stock": 6,
+    "stockStatus": "Low Stock",
+    "image": "/assets/products/livestock/prod-99.webp",
+    "popularityScore": 88,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 bag",
+    "description": "Free-Range Desi Bird Grain Mix under Poultry Feed (Animal Husbandry), supplied directly by GreenValley Farm in Nashik, Maharashtra with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-100",
+    "name": "30L Food-Grade Stainless Steel Milk Can",
+    "category": "Animal Husbandry",
+    "subCategory": "Dairy Equipment",
+    "price": 2650,
+    "unit": "piece",
+    "seller": "Harpreet Singh",
+    "farmName": "Golden Field Collective",
+    "location": "Ludhiana, Punjab",
+    "stock": 25,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-100.webp",
+    "popularityScore": 75,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "30L Food-Grade Stainless Steel Milk Can under Dairy Equipment (Animal Husbandry), supplied directly by Golden Field Collective in Ludhiana, Punjab with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-101",
+    "name": "Digital Milk Fat & Lactometer Tester",
+    "category": "Animal Husbandry",
+    "subCategory": "Dairy Equipment",
+    "price": 3400,
+    "unit": "piece",
+    "seller": "Vikram Thakur",
+    "farmName": "Orchard Ridge Farms",
+    "location": "Shimla, Himachal Pradesh",
+    "stock": 32,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-101.webp",
+    "popularityScore": 62,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Digital Milk Fat & Lactometer Tester under Dairy Equipment (Animal Husbandry), supplied directly by Orchard Ridge Farms in Shimla, Himachal Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-102",
+    "name": "Rubber Anti-Slip Cow Barn Mat (6x4 ft)",
+    "category": "Animal Husbandry",
+    "subCategory": "Dairy Equipment",
+    "price": 2150,
+    "unit": "piece",
+    "seller": "Suresh Deshmukh",
+    "farmName": "Sahyadri Agro Produce",
+    "location": "Lasalgaon, Maharashtra",
+    "stock": 39,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-102.webp",
+    "popularityScore": 49,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "Rubber Anti-Slip Cow Barn Mat (6x4 ft) under Dairy Equipment (Animal Husbandry), supplied directly by Sahyadri Agro Produce in Lasalgaon, Maharashtra with verified quality grading.",
+    "featured": true
+  },
+  {
+    "id": "prod-103",
+    "name": "Single-Bucket Portable Electric Milking Machine",
+    "category": "Animal Husbandry",
+    "subCategory": "Milking Machines",
+    "price": 24800,
+    "unit": "piece",
+    "seller": "Gurmeet Kaur",
+    "farmName": "Sutlej Heritage Farms",
+    "location": "Karnal, Haryana",
+    "stock": 46,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-103.webp",
+    "popularityScore": 36,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Single-Bucket Portable Electric Milking Machine under Milking Machines (Animal Husbandry), supplied directly by Sutlej Heritage Farms in Karnal, Haryana with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-104",
+    "name": "Double-Bucket Dairy Farm Milking Unit",
+    "category": "Animal Husbandry",
+    "subCategory": "Milking Machines",
+    "price": 38500,
+    "unit": "piece",
+    "seller": "Murugan Selvam",
+    "farmName": "Cauvery Spice Growers",
+    "location": "Erode, Tamil Nadu",
+    "stock": 53,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-104.webp",
+    "popularityScore": 98,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      },
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Double-Bucket Dairy Farm Milking Unit under Milking Machines (Animal Husbandry), supplied directly by Cauvery Spice Growers in Erode, Tamil Nadu with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-105",
+    "name": "Silicone Teat Cup Liner Replacement Set",
+    "category": "Animal Husbandry",
+    "subCategory": "Milking Machines",
+    "price": 890,
+    "unit": "piece",
+    "seller": "Anita Devi",
+    "farmName": "Shivalik Apiary Co-op",
+    "location": "Dehradun, Uttarakhand",
+    "stock": 60,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-105.webp",
+    "popularityScore": 85,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "Silicone Teat Cup Liner Replacement Set under Milking Machines (Animal Husbandry), supplied directly by Shivalik Apiary Co-op in Dehradun, Uttarakhand with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-106",
+    "name": "Chelated Mineral Mixture Lick Block (5 kg)",
+    "category": "Animal Husbandry",
+    "subCategory": "Livestock Supplies",
+    "price": 480,
+    "unit": "piece",
+    "seller": "Prakash Gowda",
+    "farmName": "Kaveri Polyhouse Farms",
+    "location": "Kolar, Karnataka",
+    "stock": 67,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-106.webp",
+    "popularityScore": 72,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      },
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Chelated Mineral Mixture Lick Block (5 kg) under Livestock Supplies (Animal Husbandry), supplied directly by Kaveri Polyhouse Farms in Kolar, Karnataka with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-107",
+    "name": "Automatic Float-Valve Cattle Water Trough",
+    "category": "Animal Husbandry",
+    "subCategory": "Livestock Supplies",
+    "price": 1650,
+    "unit": "piece",
+    "seller": "Mahesh Yadav",
+    "farmName": "Narmada Krishi Kendra",
+    "location": "Indore, Madhya Pradesh",
+    "stock": 74,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-107.webp",
+    "popularityScore": 59,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "K. Sharma",
+        "rating": 4,
+        "comment": "Reliable batch performance in field use."
+      },
+      {
+        "author": "S. Verma",
+        "rating": 5,
+        "comment": "Excellent germination and clean packaging."
+      }
+    ],
+    "minOrder": "1 piece",
+    "description": "Automatic Float-Valve Cattle Water Trough under Livestock Supplies (Animal Husbandry), supplied directly by Narmada Krishi Kendra in Indore, Madhya Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-108",
+    "name": "Ear Tagging Applicator & 50 Numbered Tags",
+    "category": "Animal Husbandry",
+    "subCategory": "Livestock Supplies",
+    "price": 760,
+    "unit": "piece",
+    "seller": "Kiran Reddy",
+    "farmName": "Deccan Seed & Agro",
+    "location": "Guntur, Andhra Pradesh",
+    "stock": 81,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-108.webp",
+    "popularityScore": 46,
+    "reviewCount": 0,
+    "rating": null,
+    "reviews": [],
+    "minOrder": "1 piece",
+    "description": "Ear Tagging Applicator & 50 Numbered Tags under Livestock Supplies (Animal Husbandry), supplied directly by Deccan Seed & Agro in Guntur, Andhra Pradesh with verified quality grading.",
+    "featured": false
+  },
+  {
+    "id": "prod-109",
+    "name": "Udder Hygiene & Herbal Teat Dip Solution",
+    "category": "Animal Husbandry",
+    "subCategory": "Livestock Supplies",
+    "price": 340,
+    "unit": "litre",
+    "seller": "Bhavesh Desai",
+    "farmName": "Saurashtra Agro Hub",
+    "location": "Rajkot, Gujarat",
+    "stock": 88,
+    "stockStatus": "In Stock",
+    "image": "/assets/products/livestock/prod-109.webp",
+    "popularityScore": 33,
+    "reviewCount": 2,
+    "rating": 4.5,
+    "reviews": [
+      {
+        "author": "M. Patel",
+        "rating": 4,
+        "comment": "Delivered on time and matched grade specifications."
+      },
+      {
+        "author": "R. Nair",
+        "rating": 5,
+        "comment": "Great quality at direct farmer pricing."
+      }
+    ],
+    "minOrder": "5 litre",
+    "description": "Udder Hygiene & Herbal Teat Dip Solution under Livestock Supplies (Animal Husbandry), supplied directly by Saurashtra Agro Hub in Rajkot, Gujarat with verified quality grading.",
+    "featured": false
+  }
+]
